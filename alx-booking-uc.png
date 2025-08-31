@@ -1,0 +1,53 @@
+This is a placeholder for the Use Case Diagram. 
+
+To create the actual diagram, you should:
+
+1. Go to draw.io (https://app.diagrams.net/)
+2. Create a new diagram
+3. Select "UML" -> "Use Case Diagram"
+4. Add the following elements:
+
+ACTORS (represented as stick figures):
+- Guest User
+- Registered User  
+- Property Owner
+- Admin
+- Payment System (external system)
+
+USE CASES (represented as ovals):
+- Browse Properties
+- Search Properties
+- Register Account
+- User Login
+- Make Booking
+- Cancel Booking
+- Manage Bookings
+- Process Payment
+- Verify Payment
+- List Property
+- Update Property
+- Manage Property Listings
+- Generate Reports
+- Manage User Accounts
+- Send Notifications
+- View Booking History
+- Leave Reviews
+- Manage Reviews
+
+RELATIONSHIPS:
+- Connect actors to their respective use cases with lines
+- Use <<include>> relationships where appropriate
+- Use <<extend>> relationships for optional flows
+- Group related use cases in system boundary boxes
+
+SYSTEM BOUNDARY:
+Draw a rectangle around all use cases to represent the booking system boundary.
+
+5. Export as PNG with filename "alx-booking-uc.png"
+6. Replace this file with your exported diagram
+
+The diagram should clearly show:
+- Who can interact with the system (actors)
+- What functionality they can access (use cases)
+- The relationships between actors and use cases
+- The scope of the system (system boundary)
